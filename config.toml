@@ -32,6 +32,8 @@ enableRobotsTXT = true
     #imageUrl = 'img/headshot_1.jpg'
     imageWidth = 150
     imageHeight = 150
+    # number of latest blog posts linked under the profile (layouts/_partials/index_profile.html)
+    recentPostsCount = 4
 
   [[params.socialIcons]]
     name = 'email'

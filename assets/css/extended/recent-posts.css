@@ -1,0 +1,63 @@
+/* "Recent posts" list shown under the home-page profile (layouts/_partials/index_profile.html) */
+.recent-posts {
+    width: 100%;
+    max-width: var(--main-width);
+    margin-top: 1.5rem;
+    text-align: start;
+}
+
+.recent-posts h2 {
+    font-size: 1.1rem;
+    margin-bottom: 0.5rem;
+    color: var(--secondary);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.recent-posts ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.recent-posts li {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 1rem;
+    padding: 0.6rem 0;
+    border-bottom: 1px solid var(--border);
+}
+
+.recent-posts li a {
+    color: var(--primary);
+    font-weight: 500;
+}
+
+.recent-posts li a:hover {
+    text-decoration: underline;
+}
+
+.recent-posts time {
+    flex-shrink: 0;
+    font-size: 0.85rem;
+    color: var(--secondary);
+}
+
+.recent-posts-all {
+    display: inline-block;
+    margin-top: 0.75rem;
+    font-size: 0.9rem;
+    color: var(--secondary);
+}
+
+.recent-posts-all:hover {
+    color: var(--primary);
+}
+
+@media screen and (max-width: 480px) {
+    .recent-posts li {
+        flex-direction: column;
+        gap: 0.2rem;
+    }
+}
