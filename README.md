@@ -6,7 +6,7 @@ Website https://vltraheaven.io
 
 ## What this is
 
-**vltraheaven.io** is a personal portfolio and technical blog for **Julio A. Hawthorne**, a *Cloud Native Application Engineer and Open-Source Software Enthusiast*. Most of the content is about DevOps, Linux and Kubernetes: CKA/CKAD/CKS exam notes, container runtimes, Kata Containers, deploying with Rancher/RKE2, plus gaming on Linux. The site is fully static, with no backend, database or application server. The one dynamic feature, the contact form, is handled by **Netlify Forms**.
+**vltraheaven.io** is a personal portfolio and technical blog for **Julio A. Hawthorne**, a *Cloud Native Application Engineer and Open-Source Software Enthusiast*. Most of the content is about DevOps, Linux and Kubernetes. The one dynamic feature, the contact form, is handled by **Netlify Forms**.
 
 ## Tech stack
 
