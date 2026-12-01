@@ -2,10 +2,11 @@
 title = "Distribution Agnostic Linux Applications"
 date = 2019-08-29
 author = "Julio Hawthorne"
-banner = "img/kirokaze-horus.gif"
 description = "Review of portable, distro-agnostic packaging formats."
 tags = ["linux"]
 keywords = ["flatpak", "appimage", "snapd", "snap"]
+[cover]
+image = "/img/kirokaze-horus.gif"
 +++
 ---
 Cover image created by [Kirokaze](https://www.deviantart.com/kirokaze)

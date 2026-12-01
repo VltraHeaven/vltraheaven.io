@@ -2,10 +2,11 @@
 title = "Kubernetes Exam Notes"
 date = "2020-12-04"
 author = "Julio Hawthorne"
-banner = "img/terminal.gif"
 description = "Notes for the CKA, CKAD, and CKS exams."
 tags = ["kubernetes"]
 keywords = ["devops", "education", "linux", "kubernetes", "cka", "ckad", "cks"]
+[cover]
+image = "/img/terminal.gif"
 +++
 
 ## Certified Kubernetes Application Developer

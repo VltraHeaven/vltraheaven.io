@@ -2,10 +2,11 @@
 title = "Down the Rabbit Hole - Kata Containers"
 date = 2019-07-31
 author = "Julio Hawthorne"
-banner = "img/nihon_warning.jpg"
 description = "An in-depth guide to installing and configuring Kata Containers from source."
 tags = ["containers"]
 keywords = ["kata containers", "container runtime", "application security", "kubernetes" ]
+[cover]
+image = "/img/nihon_warning.jpg"
 +++
 ---
 

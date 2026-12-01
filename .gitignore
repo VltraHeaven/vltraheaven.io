@@ -1,8 +1,18 @@
+# IDE
 .idea
-themes/terminal/node_modules
-public/*
+
+# Hugo build output
+public/
+.hugo_build.lock
+
+# Generated resources
+resources/_gen/
+
+# Node (not needed by PaperMod; kept in case of tooling)
+node_modules/
+
+# Work-in-progress posts
 content/posts/devops/work_in_progress
 content/posts/infosec/work_in_progress
 content/posts/linux/work_in_progress
 content/posts/emulation/work_in_progress
-*/package-lock.json

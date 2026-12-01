@@ -1,58 +1,78 @@
 baseURL = 'https://vltraheaven.io/'
-languageCode = 'en-us'
+locale = 'en-us'
 title = 'vltraheaven.io'
+theme = 'PaperMod'
 
-theme = ['pico']
+copyright = '【vltraheaven】 © 2026'
+enableRobotsTXT = true
 
-[module]
-[[module.imports]]
-  path = 'github.com/negrel/hugo-theme-pico'
-
+# The posts contain raw HTML, so unsafe rendering must stay enabled
 [markup.goldmark.renderer]
   unsafe = true
 
 [params]
-description = 'vltraheaven'
-email = "contact@vltraheaven.io"
-#darkMode = 'always'
+  description = 'Cloud Native Application Engineer and Open-Source Software Enthusiast.'
+  # 'auto' follows the visitor's OS color-scheme preference
+  defaultTheme = 'auto'
+  ShowReadingTime = true
+  ShowWordCount = true
+  ShowPostNavLinks = true
+  ShowBreadCrumbs = true
+  ShowCodeCopyButtons = true
+  ShowToc = true
+  TocOpen = false
+  ShowRssButtonInSectionTermList = true
+  ShowShareButtons = false
+
+  # Homepage: profile view (replaces the old hero widget)
+  [params.profileMode]
+    enabled = true
+    title = 'Julio A. Hawthorne'
+    subtitle = 'Cloud Native Application Engineer and Open-Source Software Enthusiast.'
+    #imageUrl = 'img/headshot_1.jpg'
+    imageWidth = 150
+    imageHeight = 150
+
+  [[params.socialIcons]]
+    name = 'email'
+    url = 'mailto:contact@vltraheaven.io'
+    title = 'Contact me'
+
+  [[params.socialIcons]]
+    name = 'github'
+    url = 'https://github.com/VltraHeaven'
+
+  [params.cover]
+    # clicking a cover image opens the full-size original
+    linkFullImages = true
 
 # Navigation bar
 [menu]
 
-[[menu.main]]
-identifier = "home" # identifier is use for translations
-pre = "" # pre is inserted before the translation (icons, image, etc)
-url = "/" 
-weight = 10
+  [[menu.main]]
+    name = 'Home'
+    url = '/'
+    weight = 10
 
-[[menu.main]]
-identifier = "blog" # identifier is use for translations
-pre = "" # pre is inserted before the translation (icons, image, etc)
-url = "/blog/" 
-weight = 20 
+  [[menu.main]]
+    name = 'Blog'
+    url = '/blog/'
+    weight = 20
 
-[[menu.main]]
-identifier = "contact" # identifier is use for translations
-pre = "" # pre is inserted before the translation (icons, image, etc)
-url = "/#contact" 
-weight = 30 
-
-# Syntax highlightning
-[markup.highlight]
-guessSyntax = true 
-lineNumbersInTable = true 
-noClasses = false # Set to false to use the Pico default theme.
-tabWidth = 2 
+  [[menu.main]]
+    name = 'Contact'
+    url = 'mailto:contact@vltraheaven.io'
+    weight = 40
 
 [taxonomies]
-category = "categories"
-tag = "tags"
+  category = 'categories'
+  tag = 'tags'
 
 [languages.en]
-title = "vltraheaven.io"
-keywords = ["devops", "linux", "kubernetes"]
-copyright = "【vltraheaven】 © 2023"
-contentDir = 'content/en'
-languageCode = 'en'
-languageName = 'English'
-weight = 0
+  title = 'vltraheaven.io'
+  keywords = ['devops', 'linux', 'kubernetes']
+  copyright = '【vltraheaven】 © 2026'
+  contentDir = 'content/en'
+  locale = 'en'
+  label = 'English'
+  weight = 0

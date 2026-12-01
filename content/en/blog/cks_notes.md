@@ -2,13 +2,14 @@
 title = "Certified Kubernetes Security Specialist Exam Notes"
 date = "2023-02-21"
 author = "Julio Hawthorne"
-banner = "img/cks.jpg"
 description = "Notes for the CKS exam."
 tags = ["Kubernetes"]
 keywords = ["DevOps", "education", "Linux", "Kubernetes", "cks"]
+[cover]
+image = "/img/cks.jpg"
 +++
 
-![MITRE Kubernetes ATT&CK Matrix](img/MITRE.png)
+![MITRE Kubernetes ATT&CK Matrix](/img/MITRE.png)
 
 # References
 
@@ -150,7 +151,7 @@ Interesting Kubernetes Dashboard Arguments:
 
 An `Ingress` acts as a configuration wrapper that provides instructions to an ingress controller on how to proxy traffic to a `Service`.
 
-![Ingress Architecture Diagram](img/ingress_architecture.png)
+![Ingress Architecture Diagram](/img/ingress_architecture.png)
 
 A `ClusterIP` service always routes traffic to Pods.
 
@@ -336,7 +337,7 @@ Using the manifests above, any pods with the label `role: metadata-accessor` wil
 
 CIS Benchmarks provide default Kubernetes security rules. Instructions for applying CIS Benchmark rules are given using the default configuration file locations of `kubeadm`.
 
-[CIS Kubernetes Benchmark v1.6.0](img/CIS_Kubernetes_Benchmark_v1.6.0.pdf)
+[CIS Kubernetes Benchmark v1.6.0](/img/CIS_Kubernetes_Benchmark_v1.6.0.pdf)
 <embed src="img/CIS_Kubernetes_Benchmark_v1.6.0.pdf" type="application/pdf" height="600" width="100%">
 
 [`kube-bench`](https://github.com/aquasecurity/kube-bench) checks whether Kubernetes is deployed according to security best practices as defined in the CIS Kubernetes Benchmark
@@ -561,7 +562,7 @@ In this regard, _Kubernetes does not have objects which represent normal user a
 
 ## User Certificate Generation Process
 
-![User Certificate Generation Process](img/user-certificate-creation.png)
+![User Certificate Generation Process](/img/user-certificate-creation.png)
 
 - Use `openssl` to create a key and Certificate Signing Request.
 ```
@@ -674,7 +675,7 @@ spec:
 
 ## Pod Request Workflow
 
-![Kubernetes Pod Request Workflow](img/kubernetes-pod-request-workflow.png)
+![Kubernetes Pod Request Workflow](/img/kubernetes-pod-request-workflow.png)
 
 1. Authentication - Validate the identity of the account making the request
 2. Authorization - Verify if the authenitcated account has permissions to create pods
@@ -939,7 +940,7 @@ $ kubectl get secret -A -oyaml | kubectl replace -f -
 
 "Containers are not contained". Containers still communicate with the host's kernel during runtime. If a container breakout takes place in one container, an attacker could gain access to all other containers running on the host. A Container Runtime Sandbox acts as an additional security layer to reduce the attack surface exposed to a container. This Sandbox blocks a container from making syscalls directly to the host's kernel.
 
-![Container Sandbox Diagram](img/container-sandbox-diagram.png)
+![Container Sandbox Diagram](/img/container-sandbox-diagram.png)
 
 ## Container Runtime Sandbox Considerations
 - May require more resources
@@ -960,21 +961,21 @@ The Open Container Initiative (OSI) is a Linux Foundation project that designs o
 - Add the `--container-runtime={string}` or `--container-runtime-endpoint {string}` argument to the `kubelet` configuration.
 - Create a `RuntimeClass` resource in the cluster - [Runtime Class | Kubernetes](https://kubernetes.io/docs/concepts/containers/runtime-class/)
 
-![Container Runtime Diagram](img/container-runtime-diagram.png)
+![Container Runtime Diagram](/img/container-runtime-diagram.png)
 
 Currently, the `kubelet` can only use one container runtime at any given time. Using a Container Runtime allows the use of other runtimes increases the flexibility of the cluster (docker, containerd).
 
 ## Kata Containers
 [Kata Containers](https://katacontainers.io/) is a runtime sandbox that provides additional isolation to containers using a lightweight VM and individual kernels. "A second layer of isolation is created on top of those provided by traditional namespace-containers. The hardware virtualization interface is the basis of this additional layer. Kata will launch a lightweight virtual machine, and use the guest’s Linux kernel to create a container workload, or workloads in the case of multi-container pods. In Kubernetes and in the Kata implementation, the sandbox is carried out at the pod level. In Kata, this sandbox is created using a virtual machine." - [kata-containers/virtualization.md at main · kata-containers/kata-containers · GitHub](https://github.com/kata-containers/kata-containers/blob/main/docs/design/virtualization.md#virtualization-in-kata-containers)
 
-![Kata Containers](img/kata-containers.png)
+![Kata Containers](/img/kata-containers.png)
 
 ## gVisor
 "gVisor is an application kernel, written in Go, that implements a substantial portion of the [Linux system call interface](https://en.wikipedia.org/wiki/Linux_kernel_interfaces). It provides an additional layer of isolation between running applications and the host operating system." - [What is gVisor? - gVisor](https://gvisor.dev/docs/)
 
 gVisor (`runsc`) acts as a user-space kernel for containers that simulates kernel syscalls with limited functionality.
 
-![gvisor](img/gvisor.png)
+![gvisor](/img/gvisor.png)
 
 ## Configuring a `RuntimeClass`
 ```yaml
@@ -1060,7 +1061,7 @@ spec:
 
 Privileged means the container's root user is directly mapped to UID 0 (root) on the host.
 
-![](img/ralph.jpg)
+![](/img/ralph.jpg)
 
 By default, Docker containers run as "unprivileged" and running privileged containers requires the following `docker run` command:
 ```shell
@@ -1100,11 +1101,11 @@ spec:
 
 Mutual TLS (mTLS) is a bilateral authentication method that allows two parties to authenticate each other simultaneously. By default, Kubernetes allows all pods to communicate over unencrypted channels. mTLS allows pods to communicate using encrypted network traffic. To achieve this, each app container would need the ability to encrypt and decrypt traffic.
 
-![mTLS Diagram](img/mtls.png)
+![mTLS Diagram](/img/mtls.png)
 
 A ServiceMesh can be used to make the setup and management of mTLS easier. This allows the application containers to continue to use HTTP communication while the ServiceMesh or Proxy sidecar containers manage TLS logic.
 
-![ServiceMesh/Proxy Diagram](img/servicemesh.png)
+![ServiceMesh/Proxy Diagram](/img/servicemesh.png)
 
 ServiceMesh Providers:
 - [Istio]( https://istio.io/)
@@ -1145,10 +1146,10 @@ metadata:
 # Image Footprint
 
 Containers vs. Virtual Machines
-![](img/containers-vms.png)
+![](/img/containers-vms.png)
 
 All containers are organized in kernel groups and have access to the same host kernel of the same host's Operating System.
-![](img/containers-kernel.png)
+![](/img/containers-kernel.png)
 
 Container images are built in layers. As layers increase, so does the size of the container image. When creating a Dockerfile, only the instructions `RUN`, `COPY`, and `ADD` create layers. All other instructions create temporary images and do not increase the size of the build.
 

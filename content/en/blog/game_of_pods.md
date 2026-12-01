@@ -2,10 +2,11 @@
 title = "Valar Dohaeris - Game of Pods"
 date = "2020-01-01"
 author = "Julio Hawthorne"
-banner = "img/valar-morghoulis.jpg"
 description = "A gamified approach to learning Kubernetes"
 tags = ["kubernetes"]
 keywords = ["kubernetes", "containers", "cka", "ckad", "education", "linux", "devops"]
+[cover]
+image = "/img/valar-morghoulis.jpg"
 +++
 ---
 

@@ -2,10 +2,11 @@
 title = "Awesome DevOps"
 date = 2021-03-04
 author = "Julio Hawthorne"
-banner = "img/empire.gif"
 description = "Reference list of common DevOps tools and terminology."
 tags = ["devops"]
 keywords = ["devops", "awesomelist", "linux", "kubernetes", "programming", "cloud native"]
+[cover]
+image = "/img/empire.gif"
 +++
 
 ## Terminology

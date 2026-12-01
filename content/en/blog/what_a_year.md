@@ -2,10 +2,11 @@
 title = "What a year..."
 date = "2020-11-03"
 author = "Julio Hawthorne"
-banner = "img/rjuchem_london.jpg"
 description = "Pulling hope out of the chaos of 2020"
 tags = ["life"]
 keywords = []
+[cover]
+image = "/img/rjuchem_london.jpg"
 +++
 
 Cover image created by [Ricardo Juchem](https://twitter.com/ricardojuchem)

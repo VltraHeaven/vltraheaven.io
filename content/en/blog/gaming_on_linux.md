@@ -2,10 +2,11 @@
 title = "The New Wave: PC Gaming on Linux"
 date = "2020-04-17"
 author = "Heaven"
-banner = "img/shodan_ascii.jpg"
 description = "A comprehensive beginner's guide for gaming on Linux"
 tags = ["gaming"]
 keywords = ["steam", "proton", "lutris", "wine", "DXVK", "linux"]
+[cover]
+image = "/img/shodan_ascii.jpg"
 +++
 ---
 

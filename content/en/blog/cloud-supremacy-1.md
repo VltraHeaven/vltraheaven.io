@@ -3,10 +3,11 @@ title = "Cloud Supremacy, Pt. 1"
 subtitle = "My experiences deploying a Hugo website to Kubernetes using RKE2 and Rancher"
 date = "2022-01-05"
 author = "Julio Hawthorne"
-banner = "img/rancher.png"
 description = "Cloud Supremacy, Pt. 1: Introduction"
 tags = ["kubernetes"]
 keywords = ["rancher", "kubernetes", "gcp", "terraform", "rke2"]
+[cover]
+image = "/img/rancher.png"
 +++
 
 # Table of Contents
@@ -30,7 +31,7 @@ I'll leverage [Terraform](https://developer.hashicorp.com/terraform/intro) and [
 
 # Architectural Design
 ---
-![Architecture Diagram](img/cloud-supremacy-diagram.png)
+![Architecture Diagram](/img/cloud-supremacy-diagram.png)
 
 The diagram above visually describes the infrastructure's design. The rke2 cluster hosting the Rancher Management Server will only have one node for simplicity. Still, we will provision a Jumpbox host to access the Rancher WebUI to avoid exposing the cluster hosting Rancher to the internet. Firewall rules will also be in place to control network access between all hosts and the internet.
 
