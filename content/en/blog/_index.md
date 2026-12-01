@@ -1,4 +1,4 @@
 +++
-title = "Down the rabbit hole..."
+title = ""
 
 +++
